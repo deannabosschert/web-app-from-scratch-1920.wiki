@@ -1,0 +1,16 @@
+# Week 1
+## Maandag
+* Schrijven van readme 
+* API uitzoeken
+* Data asynchroon inladen
+* JSON parsen
+* Data in LocalStorage opslaan
+
+## Dinsdag
+* Data renderen op de overview-pagina
+* Lijst met data-items tonen in de DOM middels template literals
+* Kleine refactors
+* Gekeken naar errorhandling (status-based rendering)
+* Alle repo's forken + mirroren
+
+## Woensdag
