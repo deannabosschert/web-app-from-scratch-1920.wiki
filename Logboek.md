@@ -15,8 +15,9 @@
 * Alle repo's forken + mirroren
 
 ## Woensdag
-* Deploys fixen
-
+* Deploys gefixt
+* Template-repo gemaakt incl wiki
+* Begin router toegevoegd
 
 ## Donderdag
 
