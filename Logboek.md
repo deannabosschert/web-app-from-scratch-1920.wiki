@@ -1,6 +1,7 @@
 # Week 1
 ## Maandag
-* Schrijven van readme 
+* Schrijven van readme
+* Deployen op Netlify
 * API uitzoeken
 * Data asynchroon inladen
 * JSON parsen
@@ -14,3 +15,5 @@
 * Alle repo's forken + mirroren
 
 ## Woensdag
+* Deploys fixen
+
